@@ -34,3 +34,6 @@ To make the smaller delivery copy after rendering the master, run the following 
 ```sh
 bash compact.sh Fairy.mp4 Fairy-ASCII.mp4
 ```
+
+## Browser edition
+The web directory contains the interactive player. Supply your own 35-second piano recording as web/fairy.mp3 and run `python -m http.server 8000 -d web`. Open http://localhost:8000. The audio file stays outside Git.
